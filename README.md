@@ -191,6 +191,7 @@ Everything below is community-built and sits on top of these seams.
 
 
 - [hxlog/dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) (★1) — Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
+- [lizhijie429/dsh-root-temp-guard](https://github.com/lizhijie429/dsh-root-temp-guard) (★1) — Host plugin that blocks tool calls creating temporary files/dirs in the workspace root (argument + resolved-target layers, incl. `apply_patch`), sweeps new root entries into `tmp/_quarantine` at turn end, and ships a live-saving graphical settings page. Install: `dsh plugin --profile web add dsh-root-temp-guard`.
 
 ### Agent orchestration & Workflow
 
