@@ -322,6 +322,7 @@ Everything below is community-built and sits on top of these seams.
 - [WJDdidi-1/dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) (★1) — Preflight for plugin authors: packs the plugin the way npm would, installs the tarball, imports the root export the loader mounts and mounts the panel, so a plugin the host would drop fails before release; also `init`, `dev` and `release`.
 - [WJDdidi-1/dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) (★0) — A ~70-line plugin to copy from: one sidebar tab, a host half, a bundle manifest and a passing preflight.
 - [QingJ01/dsh-side-tasks](https://github.com/QingJ01/dsh-side-tasks) (★0) — Temporary, context-inheriting side chats in the right sidebar: each opens an independent root session with its own transcript, model, permissions and usage, stays out of the ordinary session list, and is stopped and archived when its tab closes; requires the Harness adapter patch shipped in the repository.
+- [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) (★0) — Quote side chat messages, trace branch origins and track replies between Harness Desktop sessions. / 引用侧聊消息，追溯分支来源，跟踪跨会话回信。
 
 
 - [shiyan688/dsh-note-to-learn](https://github.com/shiyan688/dsh-note-to-learn) (★0) — Read notes and PDFs in a focused Windows DSH Desktop view, quote a selection in the native composer, and save the answer with a link back to the cited PDF page. English and Simplified Chinese. [Latest release](https://github.com/shiyan688/dsh-note-to-learn/releases/latest).
