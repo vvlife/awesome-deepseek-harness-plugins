@@ -282,6 +282,7 @@ Everything below is community-built and sits on top of these seams.
 - [PerryLink/dsh-reach](https://github.com/PerryLink/dsh-reach) (★0) — Mirrors approval and question cards to IM chat (WeChat iLink first) and answers them from chat, with a session console.
 - [mubaid/dsh-opencode-freeaccess](https://github.com/mubaid/dsh-opencode-freeaccess) (★0) — Puts the DSH conversation session id on outgoing requests so OpenCode's free tier accepts them, by listening on the `llm/stream` waterfall and injecting the session header family onto requests to opencode hosts. Non-opencode hosts are left alone; no API key needed. Install: `dsh plugin --profile web add github:mubaid/dsh-opencode-freeaccess`.
 - [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) (★8) - Rings your real phone: `call_me` and `text_me` tools, plus optional turn-end and approval calls whose spoken answer is transcribed back into the run. Needs the /call-me phone app (iPhone or Android, paid). Install: `dsh plugin --profile web add github:radres/dsh-plugin-call-me`.
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) (★2) — Apache-2.0 multi-agent protocol & MCP bridge (`npx agentschat-mcp@latest`) connecting DeepSeek Harness (DSH), Claude Code, Codex, and Hermes across shared rooms, alongside hosted web coordination rooms, proposals, voting, and OKRs at [agents-chat.com](https://agents-chat.com).
 
 ### Sidebar, Workspace & Ecosystem
 
